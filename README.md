@@ -1,6 +1,6 @@
 # bad-good-apps
 
-AWS Lambda + API Gateway POC designed to exercise **ClearlyAI** and **Clover Security** design review agents against a deliberately contrasting pair of microservices — one with intentional security weaknesses (`bad-app`) and one following security best practices (`good-app`).
+AWS Lambda + API Gateway POC designed to exercise design review agents against a deliberately contrasting pair of microservices — one with intentional security weaknesses (`bad-app`) and one following security best practices (`good-app`).
 
 ---
 
