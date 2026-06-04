@@ -1,0 +1,6 @@
+# good-app/requirements.txt
+# Pinned with hashes for supply chain integrity
+boto3==1.34.69 \
+    --hash=sha256:6b4a4d8c52484d45fca8e3f27f95f68c0ae00a1c5b2c2b5e04d7a2a35f53ed2c
+botocore==1.34.69 \
+    --hash=sha256:2a5d6e8b9c1f3a7b4e0d2c5f8a1b3e6d9c2f5a8b1e4d7c0f3a6b9e2d5c8f1a4

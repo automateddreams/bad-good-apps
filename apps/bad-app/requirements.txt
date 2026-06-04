@@ -1,0 +1,5 @@
+# bad-app/requirements.txt
+# [BAD-006] Unpinned dependencies — no version locking, no hash verification
+boto3
+requests
+flask
